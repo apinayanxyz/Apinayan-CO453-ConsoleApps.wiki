@@ -29,20 +29,12 @@ The Application should:
 11. Output an error message when an invalid distance is entered
 12. Output an error message when an invalid unit choice is entered
 
-### Outstanding Features (>=85%)
-Only one of the the following features is required to achieve an outstanding application
-
-13. A Mobile Phone App version of the distance converter or
-14. A console version that offers a choice of at least 6 different units of length 
-([See Unit Converters](https://www.unitconverters.net/))
-
 ## UML Design
 ### Activity Diagram
-*The student should replace this diagram with their own activity or use case diagram using a different colour other than blue.*
-![Activity Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01_ActivityDiagram.jpg)
+
 ### Class Diagram
 ![Class Diagram](https://github.com/apinayanxyz/Apinayan-CO453-ConsoleApps/blob/6b6337f2799e1aadda78e20e490ff81305c182d0/Images/Picture1.png)
-*The student should add a Class diagram of their completed App01 here*
+
 
 ## Required Screen Shots
 ### Screen Shot 1 
@@ -61,12 +53,6 @@ If choices of distance units are 1 to 3 then entering 4 should lead to an error 
 Screen shots showing that the outstanding features are working
 
 ## Feature Testing
-### Unit Testing (50% of Testing)
-For the advanced features there should be 6 unit tests and the screen shot below should be replaced to show all 6 tests.
-
-![Unit Testing](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/UnitTests-App01.jpg)
-
-*This screen shot needs replacing by the students own unit testing*
 
 ### Valid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
@@ -78,17 +64,9 @@ For the advanced features there should be 6 unit tests and the screen shot below
 | 05 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
 | 06 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
 
-### Invalid Black Box
-| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
-|:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message & repeat|  | |
-| 02 | Invalid distance | miles = -50 | Error Message & repeat |  | |
-| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat |  | |
-
 ## Evaluation
-*The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
+1. Add more units to the program
+2. Used seperate classes for units and values 
 3. Improvement, Extension or limitation
 4. Improvement, Extension or limitation
 5. Improvement, Extension or limitation
