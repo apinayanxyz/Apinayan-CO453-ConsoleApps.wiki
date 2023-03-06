@@ -57,16 +57,16 @@ Screen shots showing that the outstanding features are working
 ### Valid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 2.0 | 10560 |  | |
-| 02 | Feet to Miles | feet = 10560 | 2.0 |  | |
-| 03 | Miles to Metres | metres = 2.0 | 3218.69 |  | |
-| 04 | Metres to Miles | metres = 3218.69 | 2.0 |  | |
-| 05 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
-| 06 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
+| 01 | Miles to Feet | miles = 2.0 | 10560 | 10560 | expected result |
+| 02 | Feet to Miles | feet = 10560 | 2.0 | 2.0 | expected result |
+| 03 | Miles to Metres | metres = 2.0 | 3218.69 | 3218.69 | expected result |
+| 04 | Metres to Miles | metres = 3218.69 | 2.0 | 2.0 | expected result |
+| 05 | Metres to Feet | metres = 2.0 | 6.56168 | 6.56168 | expected result |
+| 06 | Feet to Metres | feet = 6.56168 | 2.0 | 2.0 | expected result |
 
 ## Evaluation
 1. Add more units to the program
-2. Used seperate classes for units and values 
+2. Used separate classes for units and values 
 3. Improvement, Extension or limitation
 4. Improvement, Extension or limitation
 5. Improvement, Extension or limitation
