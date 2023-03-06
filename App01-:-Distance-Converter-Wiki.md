@@ -67,6 +67,4 @@ Screen shots showing that the outstanding features are working
 ## Evaluation
 1. Add more units to the program
 2. Used separate classes for units and values 
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+3. Some parts of code can be generalised more
