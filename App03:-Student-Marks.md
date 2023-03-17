@@ -8,6 +8,7 @@ The first version of this application will allow a tutor to enter a single mark 
 ## Advanced Features
 4. Calculate and display the mean mark, the minimum mark and the maximum mark
 5. Calculate and display a grade profile (the percentage of students obtaining each grade)     
+
 | Mark Range | Grade | Classification |
 | :----: | :----: | ---- |
 | 70-100 | A | First Class |
