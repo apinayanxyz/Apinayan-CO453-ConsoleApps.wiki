@@ -46,7 +46,7 @@ The first version of this application will allow a tutor to enter a single mark 
 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |---|:---:|:---:|:---:|:---:|:---:|
-| 01 | Menu test | 1 | Moves into score unput method | Moves into score unput method | expected result |
+| 01 | Menu test | 1 | Moves into score input method | Moves into score input method | expected result |
 | 02 | Menu test | 2 | Moves onto printing scored method | Moves onto printing scored method | expected result |
 | 03 | Menu test | 3 | Moves onto printing median and max/min values | Moves onto printing median and max/min values | expected result |
 | 04 | Menu test | 4 | exits program | exits program | expected result |
