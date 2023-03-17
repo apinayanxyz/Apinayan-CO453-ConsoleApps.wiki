@@ -67,7 +67,7 @@ The first version of this application will allow a tutor to enter a single mark 
 | 09 | Max value test | Score range of 0-50 | Min=0 | min=0 | expected result |
 
 ## Evaluation
-###Improvements and new features
+### Improvements and new features
 1. Prevent program from crashing if string value is given for scored
 2. Add more text to allow for app to be easier to use/view
 3. Add option to show the distribution of grades between the list
