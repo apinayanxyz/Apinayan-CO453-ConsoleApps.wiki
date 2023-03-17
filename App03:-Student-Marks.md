@@ -42,6 +42,29 @@ The first version of this application will allow a tutor to enter a single mark 
 ![Menu](https://user-images.githubusercontent.com/103939256/225897832-8ff40ba6-de53-45f1-bc38-46959cb7e651.png)
 
 ### Results of Unit Testing
+#### Tests for menu
+
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|---|:---:|:---:|:---:|:---:|:---:|
+| 01 | Menu test | 1 | Moves into score unput method | Moves into score unput method | expected result |
+| 02 | Menu test | 2 | Moves onto printing scored method | Moves onto printing scored method | expected result |
+| 03 | Menu test | 3 | Moves onto printing median and max/min values | Moves onto printing median and max/min values | expected result |
+| 04 | Menu test | 4 | exits program | exits program | expected result |
+| 05 | Menu test | 5 | restarts menu options and allows for the user to input a value again | restarts menu options and allows for the user to input a value again | expected result |
+
+##### Tests using scores
+
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|---|:---:|:---:|:---:|:---:|:---:|
+| 01 | Score boundary check | -5 | Output that is is invalid | Outputted that it was invalid | allows the user to redo that score |
+| 02 | Score boundary check | 101 | Output that is is invalid | Outputted that it was invalid | allows the user to redo that score |
+| 03 | Score boundary check | 50 | Accept score | Score accepted | Moves on to next student |
+| 04 | Median test | All scores 90 | 90 | 90 | expected result |
+| 05 | Median test | Varied scores | 64.1 | 64.1 | expected result |
+| 06 | Max value test | Score range of 90-99 | Max=99 | max=99 | expected result |
+| 07 | Max value test | Score range of 0-50 | Max=50 | max=50 | expected result |
+| 08 | Min value test | Score range of 90-99 | Min=90 | min=90 | expected result |
+| 09 | Max value test | Score range of 0-50 | Min=0 | min=0 | expected result |
 
 ## Evaluation
 
