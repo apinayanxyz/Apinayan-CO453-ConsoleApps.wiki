@@ -16,9 +16,6 @@ The user can:-
 8. Like and unlike a particular post.
 
 ## Design
-### UML: Use Case Diagram 
-*to be replaced by the student*      
-[Example Use Case Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Diagrams/App04%20UseCaseDiagram.pdf)
 
 ### UML: Class Diagram
 *to be replaced by the student*      
