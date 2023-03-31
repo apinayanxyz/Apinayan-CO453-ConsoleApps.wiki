@@ -18,11 +18,30 @@ The user can:-
 ## Design
 
 ### UML: Class Diagram
-*to be replaced by the student*      
-![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Inheritance.jpg)
+![image](https://user-images.githubusercontent.com/103939256/229089212-6b758d1a-aa24-491a-b048-a8d3bcd2ed10.png)
 
 ## Testing
-*Just add a screen shot of the 9 features listed*
+
+Menu options and input
+![image](https://user-images.githubusercontent.com/103939256/229088900-4be143a1-10e0-4c21-aa57-d7a0a86ee0fa.png)
+
+Adding message posts
+![image](https://user-images.githubusercontent.com/103939256/229088678-eb83921f-1225-46ea-bd9e-92fb673b3a6a.png)
+
+Adding photo posts
+![image](https://user-images.githubusercontent.com/103939256/229088344-5f1fe092-86ac-470c-95f2-68bf473245a9.png)
+
+Displaying all posts
+![image](https://user-images.githubusercontent.com/103939256/229088742-fd16ce43-7ba1-41c7-831f-34f3f936fb27.png)
+
+Displaying from a certain author
+![image](https://user-images.githubusercontent.com/103939256/229088820-da8fe106-9713-4df6-b69d-2105f12f25f7.png)
+
+Liking posts
+![image](https://user-images.githubusercontent.com/103939256/229089079-3a3847be-2c45-4a9e-8564-c325598696cb.png)
+
+Displaying posts with likes
+![image](https://user-images.githubusercontent.com/103939256/229089140-00d572ee-90b2-44a4-a479-cfae49a60660.png)
 
 ### Black Box Testing
 *NONE*
