@@ -52,7 +52,34 @@ The user can:-
 ![image](https://user-images.githubusercontent.com/103939256/229089140-00d572ee-90b2-44a4-a479-cfae49a60660.png)
 
 ### Black Box Testing
-*NONE*
+Menu tests
+
+| No | Proposed Test       | Data Entered     | Expected Result                | Actual Result                  | Comments |
+|:--:|---------------------|------------------|--------------------------------|--------------------------------|----------|
+| 01 | Entering menu input | 1                | Opens Create text post method  | Opens Create text post method  | expected |
+| 02 | Entering menu input | 2                | Opens Create image post method | Opens Create image post method | expected |
+| 03 | Entering menu input | 3                | Opens like post method         | Opens like post method         | expected |
+| 04 | Entering menu input | 4                | Opens DisplayAll method        | Opens DisplayAll method        | expected |
+| 05 | Entering menu input | 5                | Opens DisplayFromAuthor method | Opens DisplayFromAuthor method | expected |
+| 06 | Entering menu input | 6                | Opens DisplayWithLikes method  | Opens DisplayWithLikes method  | expected |
+| 07 | Entering menu input | Any other number | closes app                     | closes app                     | expected |
+
+Other tests
+
+| No | Proposed Test              | Data Entered                    | Expected Result                                           | Actual Result                                             | Comments                                      |
+|:--:|----------------------------|---------------------------------|-----------------------------------------------------------|-----------------------------------------------------------|-----------------------------------------------|
+| 01 | Creating post              | Any name                        | Accepts name                                              | Accepts caption                                           | expected                                      |
+| 02 | Creating post              | Any image                       | Accepts image                                             | Accepts caption                                           | expected                                      |
+| 03 | Creating post              | Any message                     | Accepts message                                           | Accepts caption                                           | expected                                      |
+| 04 | Creating post              | Any caption                     | Accepts caption                                           | Accepts caption                                           | expected                                      |
+| 05 | Post creating post         | -                               | Stores values into a post object                          | Stores values into a post object                          | Object is either a message post or image post |
+| 06 | Displaying values (All)    | Any number of posts             | Outputs all posts                                         | Outputs all posts                                         | expected                                      |
+| 07 | Displaying values (Author) | Any number of posts             | Outputs all posts which share the same name as the author | Outputs all posts which share the same name as the author | expected                                      |
+| 08 | Displaying values (Likes)  | Any number of posts             | Outputs all posts which have likes                        | Outputs all posts which have likes                        | expected                                      |
+| 09 | Liking post                | Id of existsing post            | Post likes are increased                                  | Post likes are increased                                  | expected                                      |
+| 10 | Liking post                | Random Id(Post does not exists) | Exits method                                              | Exits method                                              | expected                                      |
+| 11 | Return to menu             | End of method                   | Should return user to menu                                | Returns user to menu                                      | expected                                      |
+
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
